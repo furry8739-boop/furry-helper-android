@@ -1,0 +1,2 @@
+-keep class com.verba.helper.model.** { *; }
+-dontwarn org.mozilla.javascript.**

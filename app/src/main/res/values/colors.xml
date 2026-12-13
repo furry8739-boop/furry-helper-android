@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0A111D</color>
+    <color name="panel">#101D2E</color>
+    <color name="panel2">#16263A</color>
+    <color name="line">#31516B</color>
+    <color name="text_main">#EAF6FF</color>
+    <color name="text_muted">#8DA9C0</color>
+    <color name="ice">#8ED8FF</color>
+    <color name="ice_bright">#D9F4FF</color>
+    <color name="punishment_gold">#FFD48A</color>
+    <color name="success_teal">#1F6B5C</color>
+    <color name="record_red">#E5485D</color>
+</resources>
